@@ -1,0 +1,10 @@
+id: P11-E02
+repository: aci-gt-p11-issue-comment-created
+visibility: public
+stage: P1
+rule: P1.1
+kind: experiment
+atomic_variable: "issue_comment: types: [created]"
+expected_status: REACHABLE
+setup: AUTO_FILES
+configuration_state: COMPLETE
